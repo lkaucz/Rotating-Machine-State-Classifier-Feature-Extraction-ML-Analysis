@@ -1,0 +1,7 @@
+numpy
+pandas<2          # the script uses DataFrame.append, removed in pandas 2.0
+scipy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
